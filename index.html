@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Routine Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1 id="current-phase">Loading Routine...</h1>
+            <p id="current-time"></p>
+        </header>
+
+        <main>
+            <div id="checklist" class="task-list"></div>
+            
+            <div id="reward-container" class="reward-card locked">
+                <div class="reward-status">🔒 Reward Locked</div>
+                <div id="reward-text" class="reward-content">Complete your tasks to reveal your reward.</div>
+            </div>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
